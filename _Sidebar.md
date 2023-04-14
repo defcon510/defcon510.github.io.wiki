@@ -1,6 +1,6 @@
-## People
-delta
-* phonics puppers
+## People and Projects
+* delta
+**  phonics puppers
 
 salt
 

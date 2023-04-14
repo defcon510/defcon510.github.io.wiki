@@ -7,4 +7,5 @@ two times defcon black badge winner
 delta patented* [[the reacharound]]**
 
 *in the sense of patent medicine; no actual paperwork was filed
+
 **camera arm product

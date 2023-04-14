@@ -1,11 +1,8 @@
 ## People and Projects
-* delta
-** phonics puppers
-
+delta
+* phonics puppers
 salt
-
 may
-
 bogon
 
 ## Projects

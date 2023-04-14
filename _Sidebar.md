@@ -1,5 +1,5 @@
 ## People and Projects
-delta
+[[delta]]
 * [[phonics puppers]]
 * the reacharound
 

@@ -1,0 +1,1 @@
+these were some singing dancing animatronic dogs we salvaged in 2022 thanks to atomicthumbs

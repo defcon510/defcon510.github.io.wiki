@@ -1,5 +1,5 @@
-# People
+## People
 delta
 
-# Projects
+## Projects
 phonics pupper

@@ -1,7 +1,7 @@
 ## People and Projects
 [[delta]]
 * [[phonics puppers]]
-* the reacharound
+* [[the reacharound]]
 
 salt
 

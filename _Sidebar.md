@@ -1,12 +1,15 @@
 ## People and Projects
 delta
 * phonics puppers
+
 salt
+
 may
+
 bogon
 
 ## Projects
-phonics pupper
+dc510 and the quest for justice
 
 ## Misc
-vapr
+vicks vapowave

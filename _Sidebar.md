@@ -18,7 +18,12 @@ fstop
 friends, affiliates, etc
 
 ## Projects
-dc510 and the quest for justice
+* [[defcon 31 in 2023]]
+* dc510 and the quest for justice
 
 ## Misc
 vicks vapowave
+
+## da project graveyard
+* [[defcon 30 in 2022]]
+* [[phonics puppers]]

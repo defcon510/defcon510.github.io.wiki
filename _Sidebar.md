@@ -3,7 +3,7 @@
 * [[phonics puppers]]
 * [[the reacharound]]
 
-salt
+[[salt]]
 
 may
 

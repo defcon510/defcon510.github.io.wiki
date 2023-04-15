@@ -5,12 +5,14 @@
 * we had an intellectual roundtable breakfast symposium
 
 
-
-
-
-
-
-
-
+\
+\
+\
+\
+\
+\
+\
+\
+\
 ### delta schizoposting
 * at the quick stop checkpoint there was a man with a snake in his car i tried to help him but could not

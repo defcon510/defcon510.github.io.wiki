@@ -15,7 +15,7 @@ gleitz
 
 fstop
 
-[[friends|friends, affiliates, etc]]
+[[friends, affiliates, etc|friends]]
 
 ## Projects
 * [[defcon 31 in 2023]]

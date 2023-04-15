@@ -17,6 +17,8 @@ gleitz
 
 fstop
 
+sparks
+
 [[friends, affiliates, etc|friends]]
 
 ## Projects

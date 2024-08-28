@@ -6,6 +6,12 @@ two times defcon black badge winner
 
 delta patented* [[the reacharound]]**
 
+products after the reacharound include
+strap adapters
+further refinements*** to versaflo gear
+
 *in the sense of patent medicine; no actual paperwork was filed
 
 **camera arm product
+
+***pump up the volume

@@ -9,7 +9,7 @@
 
 [[maaaaaaaaaaaaaaaaaaaaaaaaaaaaaay]]
 
-bogon
+[[bogon]]
 
 [[ducati]]
 

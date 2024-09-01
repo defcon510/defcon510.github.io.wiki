@@ -1,5 +1,8 @@
-are we gonna have a party
+we had a party at the ballys jubilee suite
 
+originated the "help me" meme
+
+[[air bud]] brought the red phone and [[salt]] solved it
 
 
 delta missions:

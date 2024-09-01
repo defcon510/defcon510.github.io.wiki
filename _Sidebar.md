@@ -44,6 +44,7 @@ air bud
 
 ## Misc
 vicks vapowave
+* [[dc510 cultural reference]]
 * [[mahjong]]
 * [[bubb rubb]]
 * [[pocsag]]

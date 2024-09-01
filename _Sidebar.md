@@ -13,13 +13,13 @@ bogon
 
 [[ducati]]
 
-gleitz
+[[gleitz]]
 
 fstop
 
-sparks
+[[sparks]]
 
-dankerman
+d4nk0rm4n
 
 [[friends, affiliates, etc|friends]]
 
@@ -27,12 +27,16 @@ dankerman
 * [[defcon 33 in 2025]]
 * dc510 and the quest for justice
 
-## Misc
-vicks vapowave
-* [[mahjong]]
-
 ## da project graveyard
 * [[defcon 32 in 2024]]
 * [[defcon 31 in 2023]]
 * [[defcon 30 in 2022]]
 * [[phonics puppers]]
+
+## Misc
+vicks vapowave
+* [[mahjong]]
+* bubb rubb
+* pocsag
+* [[the knockout]]
+* durian wafer

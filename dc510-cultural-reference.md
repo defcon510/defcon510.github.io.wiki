@@ -7,7 +7,9 @@
 
 ## Anime
 * Neon Genesis Evangelion (the TV series, and/or The End of Evangelion)
-** (1.11 movie series optional)
+ * (1.11 movie series optional)
+
+
 Berserk, the movie trilogy
 (tv series optional)
 Golgo 13

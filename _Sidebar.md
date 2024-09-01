@@ -19,7 +19,7 @@ fstop
 
 [[sparks]]
 
-d4nk0rm4n
+[[d4nk0rm4n]]
 
 [[friends, affiliates, etc|friends]]
 

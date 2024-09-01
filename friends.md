@@ -8,6 +8,9 @@ on the linecon discord at defcon 2024, proud owner of a phonics pupper
 ## Notpike
 from thugcrowd, helped delta during the vomit incident
 
+## absz3r0
+from Notpike's DCG
+
 ## MG
 from thugcrowd, helped delta during the vomit incident
 

@@ -39,4 +39,4 @@ vicks vapowave
 * bubb rubb
 * pocsag
 * [[the knockout]]
-* durian wafer
+* [[durian wafers]]

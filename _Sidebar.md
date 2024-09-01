@@ -60,4 +60,4 @@ vicks vapowave
 * damascus??
 * keybase
 * [[sf2600]]
-* [lonely hard drive](https://twitter.com/LonelyHardDrive)
+* [[lonely hard drive]]

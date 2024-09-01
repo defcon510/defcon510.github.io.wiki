@@ -1,5 +1,7 @@
 ## echoes
 hung out at bsides 2024
+## birdee
+hangs out at some bsides
 ## Salem
 formerly dc408, formerly norcon, we went to his going away party
 ## X-Ray

@@ -36,7 +36,7 @@ fstop
 ## Misc
 vicks vapowave
 * [[mahjong]]
-* bubb rubb
-* pocsag
+* [[bubb rubb]]
+* [[pocsag]]
 * [[the knockout]]
 * [[durian wafers]]

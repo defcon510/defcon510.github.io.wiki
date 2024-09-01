@@ -21,6 +21,8 @@ fstop
 
 [[d4nk0rm4n]]
 
+[[shoto]]
+
 [[friends, affiliates, etc|friends]]
 
 ## Projects
@@ -49,9 +51,9 @@ vicks vapowave
 * paloma slush
 * ephedrine test
 * yakuza bar
-* shoto
 * ditto
 * ghost hardware
 * damascus??
 * keybase
+* [[sf2600]]
 * [lonely hard drive](https://twitter.com/LonelyHardDrive)

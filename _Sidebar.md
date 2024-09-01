@@ -27,11 +27,13 @@
 
 [[proton]]
 
+air bud
+* [[red phone]]
+
 [[friends, affiliates, etc|friends]]
 
 ## Projects
 * [[defcon 33 in 2025]]
-* [[red phone]]
 * dc510 and the quest for justice
 
 ## da project graveyard

@@ -1,0 +1,1 @@
+joined in 2020, just as covid hit, delta is waiting patiently for her to discover an interest in crime; currently has an interest in knitted octopus

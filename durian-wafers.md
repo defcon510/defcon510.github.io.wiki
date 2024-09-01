@@ -1,0 +1,1 @@
+[[delta]] brought some durian wafers to the may 9 2022 meeting. They went down ok but did not stay down so easily. Regular non-durian wafers are the official dc510 snack food

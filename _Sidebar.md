@@ -41,3 +41,16 @@ vicks vapowave
 * [[the knockout]]
 * [[durian wafers]]
 * [[cave rave]]
+* daiso
+* defcon japan
+* noodle fluid
+* red phone
+* paloma slush
+* ephedrine test
+* yakuza bar
+* shoto
+* ditto
+* ghost hardware
+* damascus??
+* keybase
+* [lonely hard drive](https://twitter.com/LonelyHardDrive)

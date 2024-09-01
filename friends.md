@@ -7,6 +7,11 @@ formerly dc408, formerly norcon, we went to his going away party
 ## X-Ray
 on the linecon discord at defcon 2024, proud owner of a phonics pupper
 
+## lauren
+
+## phyburn
+
+
 ## Notpike
 from thugcrowd, helped delta during the vomit incident
 

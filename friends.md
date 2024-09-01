@@ -11,6 +11,8 @@ on the linecon discord at defcon 2024, proud owner of a phonics pupper
 
 ## phyburn
 
+## rek2
+former head of dc415, most recently in hispagatos, we met up with him at the bsides lv pool party
 
 ## Notpike
 from thugcrowd, helped delta during the vomit incident

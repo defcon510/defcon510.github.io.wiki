@@ -1,0 +1,1 @@
+a popular furry, currently tending an artifact of great power

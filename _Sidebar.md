@@ -29,6 +29,7 @@ dankerman
 
 ## Misc
 vicks vapowave
+* [[mahjong]]
 
 ## da project graveyard
 * [[defcon 32 in 2024]]

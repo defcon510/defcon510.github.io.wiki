@@ -1,0 +1,1 @@
+a pager protocol that delta was interested in after seeing dc949 use it at... dc23? dc22? Some hardware was obtained but we could not figure out how to make the postage stamp transmitters work, limiting our use of the protocol

@@ -1,3 +1,3 @@
-previously a topic of obsession for [[delta]], the cave rave was originally held pre-covid and people joined via facebook; it ended up blowing up and getting way popular
+previously a topic of obsession for [[delta]], the cave rave was originally held pre-covid and people joined via facebook; it ended up blowing up and getting way popular; recon during the covid era revealed it to have been held in the battery davis plotting room, which dc510 later met up at
 
-a cave rave happened in 2024 and we're currently awaiting the recon report from [[air bud]]
+a cave rave in an alternate location happened in 2024 and we're currently awaiting the trip report from [[air bud]]

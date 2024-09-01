@@ -1,0 +1,1 @@
+the dankest, has a talent for rap

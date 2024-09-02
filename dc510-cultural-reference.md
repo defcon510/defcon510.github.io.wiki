@@ -44,4 +44,4 @@
 * [Universal Paperclips](https://www.decisionproblem.com/paperclips/)
 
 ## misc
-* uthermal's youtube
+* [uthermal's youtube](https://www.youtube.com/@uThermal)

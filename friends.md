@@ -28,3 +28,6 @@ from thugcrowd, helped delta during the vomit incident
 
 ## [[Tosh]]
 the host of cyberpunk cinema
+
+## Captain
+a talented blacksmith, only delta has met him

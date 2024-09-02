@@ -33,6 +33,7 @@ air bud
 * [[red phone]]
 * [[cave rave]]
 * noodle fluid
+* capsule computers
 
 [[friends, affiliates, etc|friends]]
 
@@ -58,9 +59,7 @@ vicks vapowave
 * defcon japan
 * paloma slush
 * yakuza bar
-* ditto
-* ghost hardware
-* damascus??
+* [[ditto]]
 * keybase
 * [[sf2600]]
 * [[lonely hard drive]]

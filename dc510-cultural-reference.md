@@ -39,9 +39,9 @@
 * Dark Souls / Bloodborne
 * Persona (the game series)
 * Metal Gear Solid 1, 2, 3, V (Ground Zeroes and 4 optional)
-* Ruiner
-* Frog Fractions
-* Universal Paperclips
+* [Ruiner](https://store.steampowered.com/app/464060/RUINER/)
+* [Frog Fractions](https://store.steampowered.com/app/1194840/Frog_Fractions_Game_of_the_Decade_Edition/)
+* [Universal Paperclips](https://www.decisionproblem.com/paperclips/)
 
 ## misc
 * uthermal's youtube

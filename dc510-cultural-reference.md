@@ -9,7 +9,7 @@
 * Neon Genesis Evangelion (the TV series, and/or The End of Evangelion)
   * (1.11 movie series optional)
 * Berserk, the movie trilogy
-  *(tv series optional)
+  * (tv series optional)
 * Golgo 13: The Professional
 * Akira
 * Ghost in the Shell

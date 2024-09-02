@@ -4,8 +4,10 @@
 [[delta]]
 * [[phonics puppers]]
 * [[the reacharound]]
+* [[ephedrine test]]
 
 [[salt]]
+* [[ephedrine test]]
 
 [[maaaaaaaaaaaaaaaaaaaaaaaaaaaaaay]]
 
@@ -29,6 +31,8 @@
 
 air bud
 * [[red phone]]
+* [[cave rave]]
+* noodle fluid
 
 [[friends, affiliates, etc|friends]]
 
@@ -50,13 +54,9 @@ vicks vapowave
 * [[pocsag]]
 * [[the knockout]]
 * [[durian wafers]]
-* [[cave rave]]
 * daiso
 * defcon japan
-* noodle fluid
-* red phone
 * paloma slush
-* ephedrine test
 * yakuza bar
 * ditto
 * ghost hardware

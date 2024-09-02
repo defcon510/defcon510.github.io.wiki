@@ -29,6 +29,7 @@
 * Grimes
 * Lil Peep
 * Crystal Castles / Alice Glass
+* [Kevin Gates - 2 Phones](https://www.youtube.com/watch?v=oiY_iKSpWLM)
 
 ## Clothing
 * Damascus (RIP)

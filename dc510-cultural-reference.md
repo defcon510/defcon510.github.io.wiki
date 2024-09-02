@@ -18,17 +18,18 @@
 * Ghost in the Shell 2nd Raid
 
 ## Music, vaporwave
-* Luxury Elite
-* 18 Carat Affair
-* Cat System Corp
-* Macintosh Plus
-* FM Skyline
+* [Luxury Elite](https://fortune500.bandcamp.com/album/fantasy)
+* [18 Carat Affair](https://fortune500.bandcamp.com/album/adventures-in-schizophrenia)
+* [Cat System Corp](https://www.youtube.com/watch?v=qSh2HswKn5Y)
+* [Macintosh Plus](https://vektroid.bandcamp.com/album/floral-shoppe)
+* [FM Skyline](https://fmskyline100p.bandcamp.com/album/illuminations)
+* [Diskette Park](https://diskettepark.bandcamp.com/album/stray)
 
 ## Music
-* Death Grips
-* Grimes
-* Lil Peep
-* Crystal Castles / Alice Glass
+* [Death Grips](https://soundcloud.com/deathgrips/sets/death-grips-exmilitary)
+* [Grimes](https://www.youtube.com/playlist?list=OLAK5uy_kDbq9lg1tEGiuTY7KlV3xjTZzClf4quAE)
+* [Lil Peep](https://www.youtube.com/playlist?list=PL_Om6vSzrlaQ-MiXy0AeHNuCBTp9CW1Hp)
+* [Crystal Castles / Alice Glass](https://www.youtube.com/playlist?list=OLAK5uy_ngOUyPpl4zWM2jhT2tHImi-DzpdZ-hkgA)
 * [Kevin Gates - 2 Phones](https://www.youtube.com/watch?v=oiY_iKSpWLM)
 
 ## Clothing
